@@ -28,6 +28,8 @@ I design and operate cloud-native infrastructure — systems built to scale pred
 
 ## Tech Stack
 
+<div align="center">
+
 **Cloud & Platforms**
 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
@@ -53,6 +55,8 @@ I design and operate cloud-native infrastructure — systems built to scale pred
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
+</div>
+
 ---
 
 ## Current Focus
@@ -68,8 +72,16 @@ I design and operate cloud-native infrastructure — systems built to scale pred
 ## GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BintangXD112&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=21262d" alt="Top Languages" width="400"/>
-<img src="https://streak-stats.demolab.com/?user=BintangXD112&theme=tokyonight&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9" alt="GitHub Streak" width="400"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BintangXD112&theme=tokyonight&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9" alt="GitHub Streak" width="400"/>
+
+**Most Used Languages**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
 </div>
 
 ---

@@ -69,7 +69,7 @@ I design and operate cloud-native infrastructure — systems built to scale pred
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BintangXD112&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=21262d" alt="Top Languages" width="400"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BintangXD112&theme=tokyonight&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9" alt="GitHub Streak" width="400"/>
+<img src="https://streak-stats.demolab.com/?user=BintangXD112&theme=tokyonight&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9" alt="GitHub Streak" width="400"/>
 </div>
 
 ---

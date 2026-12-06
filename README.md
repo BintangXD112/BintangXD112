@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Bintang Caesar
 
-### Cloud Systems Architect · Indonesia
+### Backend Developer · Indonesia 🇮🇩
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=560&lines=Cloud-Native+Systems+Architect;Infrastructure+Automation+Specialist;Distributed+Computing+Enthusiast;Founder+%40+NexusNode)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Backend+Developer;Golang+%7C+Rust+%7C+JavaScript+%7C+Python;Building+Scalable+Backend+Systems;Database+%26+API+Development;Founder+%40+NexusNode)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/BintangXD112)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BintangXD112)
@@ -14,89 +15,109 @@
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-I design and operate cloud-native infrastructure — systems built to scale predictably, fail gracefully, and stay secure by default. I currently run **NexusNode**, an independent cloud services practice focused on infrastructure automation for small and mid-sized teams.
+I'm a **Backend Developer** from Indonesia, passionate about building reliable, scalable, and efficient server-side applications.
 
-**Areas of focus:**
-- Cloud-native architecture and microservice design
-- Infrastructure as Code and CI/CD pipeline automation
-- Observability: metrics, logging, and distributed tracing
-- Zero-trust security and identity management
+My primary interests include **backend engineering, API development, database architecture, distributed systems, and performance optimization**.
+
+I enjoy designing systems that are not only functional but also maintainable, secure, and ready to scale.
+
+I'm also the **Founder of NexusNode**, where I explore backend infrastructure, cloud technologies, and server-side solutions.
+
+**What I Focus On:**
+
+- ⚡ Backend Development & RESTful APIs
+- 🦀 High-Performance Systems with Golang & Rust
+- 🗄️ Database Design & Optimization
+- 🔐 Authentication, Authorization & API Security
+- 🏗️ Microservices & Distributed Systems
+- 🚀 Backend Performance & Scalability
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Cloud & Platforms**
+### Programming Languages
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
-![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
-
-**Automation & Infrastructure**
-
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Alpine Linux](https://img.shields.io/badge/Alpine%20Linux-0D597F?style=flat-square&logo=alpine-linux&logoColor=white)
-
-**Data & Storage**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Languages**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-</div>
-
----
-
-## Current Focus
-
-| Infrastructure | Monitoring | Security |
-|---|---|---|
-| Kubernetes | Prometheus | Zero-Trust Networking |
-| Terraform | Grafana | Identity & Access Mgmt |
-| Multi-cloud deployments | Distributed tracing | Compliance automation |
-
----
-
-## GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BintangXD112&theme=tokyonight&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9" alt="GitHub Streak" width="400"/>
-
-**Most Used Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=sharp&logoColor=white)
+
+### Backend Frameworks & Runtime
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Apache Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
+
+### Development Tools & Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
 
 ---
 
+## 🎯 Current Focus
+
+| Area | Technologies & Interests |
+|---|---|
+| Backend Engineering | Golang, Rust, NestJS, C#, Python |
+| API Development | REST APIs, Authentication, Authorization |
+| Relational Databases | PostgreSQL, MySQL, SQLite |
+| NoSQL Databases | MongoDB, Apache Cassandra |
+| System Architecture | Microservices, Distributed Systems |
+| Infrastructure | Docker, Linux, Cloudflare |
+| Optimization | Performance, Concurrency, Scalability |
+
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-*Building reliable infrastructure, one system at a time.*
+<img src="https://github-readme-stats.vercel.app/api?username=BintangXD112&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="170"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BintangXD112&theme=tokyonight&background=0d1117&hide_border=true" alt="GitHub Streak" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BintangXD112&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="170"/>
+
+</div>
+
+---
+
+## 💡 Engineering Philosophy
+
+> "Build systems that are simple to maintain, efficient to operate, and reliable at scale."
+
+I believe good backend engineering is more than writing code. It's about making thoughtful architectural decisions, understanding trade-offs, and building software that remains reliable as complexity grows.
+
+---
+
+<div align="center">
+
+### Let's Connect!
+
+Open to collaborating on backend engineering, open-source projects, and distributed systems.
+
+**Building reliable systems, one commit at a time.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=BintangXD112&color=00D4FF&style=flat-square)
 
 </div>
